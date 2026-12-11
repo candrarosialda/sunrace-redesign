@@ -29,7 +29,7 @@ function BrandMark() {
   return (
     <a className="brand" href="#beranda" aria-label="SunRace beranda">
       <img
-        src="public/Logo.png"
+        src="/Logo.png"
         alt=""
         className="brand-logo"
       />
@@ -99,11 +99,11 @@ function ProductModal({ product, onClose }: { product: Product; onClose: () => v
 
 const heroProducts = [
   {
-    image: "public/Diva.png",
+    image: "/Diva.png",
     name: "SunRace Diva",
   },
   {
-    image: "public/Atlass.png",
+    image: "/Atlass.png",
     name: "SunRace Atlas",
   },
 ];
